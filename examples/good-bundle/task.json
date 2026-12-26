@@ -1,0 +1,8 @@
+{
+  "task_id": "sales-csv-region-totals",
+  "title": "Add per-region totals to the sales report",
+  "description": "The report script in /workspace/report totals every row of the CSV but ignores the region column. Add per-region totals while keeping the existing overall total and the command line interface unchanged.",
+  "difficulty": "hard",
+  "category": "feature",
+  "tags": ["python", "csv", "cli"]
+}
