@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "olympus-task-kit"
+version = "0.1.0"
+description = "Check, measure and package Shipd Olympus task submissions"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Mohamed Atef" }]
+keywords = ["shipd", "olympus", "task-authoring", "validation"]
+dependencies = []
+
+[project.optional-dependencies]
+tokens = ["tiktoken"]
+
+[project.scripts]
+olympus-task-kit = "olympus_kit.cli:main"
+
+[tool.setuptools]
+packages = ["olympus_kit"]
